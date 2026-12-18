@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaCore ThreatNet | Enterprise Intelligence Social Network</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="badge">THREATNET</span>
+      <h1>NexaCore<span>Social</span></h1>
+    </div>
+    <input type="text" id="searchFeed" placeholder="Search intelligence reports, tags, analysts..." onkeyup="renderPosts()" />
+    <div class="user-pill">
+      <span class="status-dot"></span>
+      <span id="currentUser">Muskaan Mishra (Founder)</span>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar: User Profile -->
+    <aside class="sidebar-left">
+      <div class="profile-card">
+        <div class="avatar">MM</div>
+        <h3>Muskaan Mishra</h3>
+        <p class="role">Founder & Chief Architect @ NexaCoreOS</p>
+        <p class="bio">Building sovereign AI & zero-trust infrastructure for global enterprises and diplomatic missions.</p>
+        <div class="stats">
+          <div><strong id="postCount">3</strong><span>Posts</span></div>
+          <div><strong id="followingCount">2</strong><span>Following</span></div>
+          <div><strong>14.8K</strong><span>Followers</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center: Create Post & Live Feed -->
+    <main class="feed-section">
+      <!-- Create Post Box -->
+      <div class="create-post">
+        <textarea id="postInput" rows="3" placeholder="Broadcast a security advisory, AI breakthrough, or threat alert..."></textarea>
+        <div class="post-actions">
+          <select id="postTag">
+            <option value="Cyber Advisory">🛡️ Cyber Advisory</option>
+            <option value="AI Research">🤖 AI Research</option>
+            <option value="Diplomatic Tech">🌐 Diplomatic Tech</option>
+          </select>
+          <button onclick="createPost()">Broadcast Intelligence</button>
+        </div>
+      </div>
+
+      <!-- Feed Container -->
+      <div id="feedContainer"></div>
+    </main>
+
+    <!-- Right Sidebar: Verified Analysts to Follow -->
+    <aside class="sidebar-right">
+      <div class="network-card">
+        <h4>Verified Security Nodes</h4>
+        <div id="analystList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
